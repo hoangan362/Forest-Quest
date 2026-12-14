@@ -167,11 +167,11 @@ public class CampaignAudioManager : MonoBehaviour
 
     private void HandleSceneMusic(string sceneName)
     {
-        if (sceneName == "final1")
+        if (sceneName == "nextmap" || sceneName == "final1")
         {
             PlayMap1GloomyMusic();
         }
-        else if (sceneName == "MainMenu")
+        else if (sceneName == "start" || sceneName == "MainMenu")
         {
             if (CampaignProgressManager.ShouldSkipStartMenu())
             {

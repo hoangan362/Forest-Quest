@@ -5068,7 +5068,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MapPortal
   portalAction: 0
-  targetSceneName: MainMenu
+  targetSceneName: start
   transitionBannerText: "\u0110ang quay l\u1EA1i Khu R\u1EEBng S\xE1ng..."
   requireAllEnemiesDefeated: 0
   useCustomArrivalSpawn: 1
@@ -5089,7 +5089,7 @@ MonoBehaviour:
   closeComingSoonButton: {fileID: 0}
   restartButton: {fileID: 0}
   mainMenuButton: {fileID: 0}
-  mainMenuSceneName: MainMenu
+  mainMenuSceneName: start
 --- !u!58 &301861929
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -14104,7 +14104,7 @@ MonoBehaviour:
   closeComingSoonButton: {fileID: 484437848}
   restartButton: {fileID: 2052803969}
   mainMenuButton: {fileID: 296549266}
-  mainMenuSceneName: MainMenu
+  mainMenuSceneName: start
 --- !u!58 &839129800
 CircleCollider2D:
   m_ObjectHideFlags: 0
@@ -14502,7 +14502,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
+    rgba: 4287945215
   m_fontColor: {r: 1, g: 0.85, b: 0.58, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -14515,7 +14515,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -23757,7 +23757,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 18a52d1e6e32f85498bdc66fcbac6958, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::StageEndGameController
-  mainMenuSceneName: MainMenu
+  mainMenuSceneName: start
   victoryPanel: {fileID: 1682112456}
   gameOverPanel: {fileID: 1682112455}
   gameOverFrame: {fileID: 1682112454}
@@ -26712,7 +26712,7 @@ Transform:
   m_GameObject: {fileID: 1423312625}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 12.989989, y: 5.35258, z: -10}
+  m_LocalPosition: {x: -7.73001, y: 1.28258, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -33337,7 +33337,7 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
+    rgba: 4287945215
   m_fontColor: {r: 1, g: 0.85, b: 0.58, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
@@ -33350,7 +33350,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -38223,7 +38223,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 941d881ac2f2a6d44b370d026a62993a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PauseMenuController
-  mainMenuSceneName: MainMenu
+  mainMenuSceneName: start
   pauseButton: {fileID: 8534245267122326555}
   pausePanel: {fileID: 5327528324583004810}
   resumeButton: {fileID: 8110659596340601565}
